@@ -1,10 +1,12 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="construction-page">
       <header className="site-header" aria-label="HybridBox">
-        <a className="wordmark" href="/" aria-label="HybridBox início">
+        <Link className="wordmark" href="/" aria-label="HybridBox início">
           HYBRID<span>BOX</span>
-        </a>
+        </Link>
         <span className="header-note">COMPETIÇÕES HÍBRIDAS</span>
         <span className="header-index">BRASIL · 2026</span>
       </header>
@@ -39,7 +41,9 @@ export default function Home() {
       <footer className="site-footer">
         <span>FORÇA. RESISTÊNCIA. COMUNIDADE.</span>
         <span className="footer-center">HYBRIDBOX © 2026</span>
-        <span>VEM AÍ <span aria-hidden="true">↗</span></span>
+        <span>
+          VEM AÍ <span aria-hidden="true">↗</span>
+        </span>
       </footer>
     </main>
   );
