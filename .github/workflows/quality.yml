@@ -30,6 +30,9 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
+      - name: Run tests
+        run: npm test
+
       - name: Check Prettier formatting
         if: ${{ always() && steps.install.outcome == 'success' }}
         run: npm run format:check
