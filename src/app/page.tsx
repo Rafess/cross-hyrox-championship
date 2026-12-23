@@ -20,7 +20,7 @@ export default function Home() {
         <h1 id="hero-title" className="hero-title">
           EM
           <br />
-          EM REFORMA<span className="title-period">.</span>
+          CONSTRUÇÃO<span className="title-period">.</span>
         </h1>
 
         <div className="hero-bottom">
